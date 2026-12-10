@@ -4,7 +4,7 @@ Open Earth Foundation case study: Climate Mitigation Data Engineer.
 
 Estimates Scope 2 (location-based) and Scope 3 (limited to power losses only) emissions for Australian data centre operators
 from NGER corporate data, and checks the Scope 2 estimate against what operators reported to NGER.
-Method and assumptions are in `METHODOLOGY.md`.
+Method, data sources, assumptions, findings and workflow are in `docs` folder.
 
 ## Project layout
 ```
